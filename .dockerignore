@@ -1,0 +1,9 @@
+.git
+.vs
+.vscode
+__pycache__
+*.pyc
+data/raw/*.csv
+data/processed/*
+docs/screenshots/*
+README.md

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# Generated data
+data/raw/*.csv
+data/processed/*
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Logs
+*.log
+
+# Docker / env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
